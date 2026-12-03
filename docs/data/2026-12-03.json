@@ -1,0 +1,1243 @@
+{
+ "date": "2026-12-03",
+ "shows": [
+  {
+   "key": "2026-12-03_1200_batulo-jun",
+   "movie": "Batulo Jun",
+   "slug": "batulo-jun",
+   "date": "2026-12-03",
+   "time": "12:00 PM",
+   "fmt": "2D",
+   "fails": 0,
+   "captures": [
+    {
+     "at": "2026-12-03T12:28:53",
+     "min": -29,
+     "sold": 19,
+     "available": 159,
+     "reserved": 0,
+     "total": 178,
+     "revenue": 7600.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 19,
+       "available": 159,
+       "reserved": 0,
+       "total": 178,
+       "revenue": 7600.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    }
+   ],
+   "show_id": 61,
+   "hall": "East Hall"
+  },
+  {
+   "key": "2026-12-03_1300_36-ko-aankada",
+   "movie": "36 Ko Aankada",
+   "slug": "36-ko-aankada",
+   "date": "2026-12-03",
+   "time": "01:00 PM",
+   "fmt": "2D",
+   "fails": 0,
+   "captures": [
+    {
+     "at": "2026-12-03T12:22:36",
+     "min": 37,
+     "sold": 2,
+     "available": 162,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 880.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 2,
+       "available": 162,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 880.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T12:32:47",
+     "min": 27,
+     "sold": 2,
+     "available": 170,
+     "reserved": 0,
+     "total": 172,
+     "revenue": 880.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 2,
+       "available": 170,
+       "reserved": 0,
+       "total": 172,
+       "revenue": 880.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T12:42:58",
+     "min": 17,
+     "sold": 2,
+     "available": 170,
+     "reserved": 0,
+     "total": 172,
+     "revenue": 880.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 2,
+       "available": 170,
+       "reserved": 0,
+       "total": 172,
+       "revenue": 880.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T12:53:11",
+     "min": 6,
+     "sold": 2,
+     "available": 167,
+     "reserved": 3,
+     "total": 172,
+     "revenue": 880.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 2,
+       "available": 167,
+       "reserved": 3,
+       "total": 172,
+       "revenue": 880.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:04:34",
+     "min": -5,
+     "sold": 8,
+     "available": 164,
+     "reserved": 0,
+     "total": 172,
+     "revenue": 3520.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 8,
+       "available": 164,
+       "reserved": 0,
+       "total": 172,
+       "revenue": 3520.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    }
+   ],
+   "show_id": 62,
+   "hall": "West Hall"
+  },
+  {
+   "key": "2026-12-03_1500_batulo-jun",
+   "movie": "Batulo Jun",
+   "slug": "batulo-jun",
+   "date": "2026-12-03",
+   "time": "03:00 PM",
+   "fmt": "2D",
+   "fails": 4,
+   "captures": [
+    {
+     "at": "2026-12-03T12:22:38",
+     "min": 157,
+     "sold": 0,
+     "available": 169,
+     "reserved": 9,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 0,
+       "available": 169,
+       "reserved": 9,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T12:32:49",
+     "min": 147,
+     "sold": 0,
+     "available": 169,
+     "reserved": 9,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 0,
+       "available": 169,
+       "reserved": 9,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T12:43:01",
+     "min": 136,
+     "sold": 0,
+     "available": 170,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 0,
+       "available": 170,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T12:53:14",
+     "min": 126,
+     "sold": 0,
+     "available": 170,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 0,
+       "available": 170,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:03:20",
+     "min": 116,
+     "sold": 0,
+     "available": 170,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 0,
+       "available": 170,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:13:29",
+     "min": 106,
+     "sold": 0,
+     "available": 170,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 0,
+       "available": 170,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:23:46",
+     "min": 96,
+     "sold": 0,
+     "available": 170,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 0,
+       "available": 170,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:33:51",
+     "min": 86,
+     "sold": 0,
+     "available": 170,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 0,
+       "available": 170,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:44:00",
+     "min": 75,
+     "sold": 3,
+     "available": 167,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 1200.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 3,
+       "available": 167,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 1200.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:54:07",
+     "min": 65,
+     "sold": 3,
+     "available": 167,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 1200.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 3,
+       "available": 167,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 1200.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    }
+   ],
+   "show_id": 63,
+   "hall": "East Hall",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://midtown.com.np/showdetail/63",
+   "fail_at": "2026-12-03T14:06:37"
+  },
+  {
+   "key": "2026-12-03_1550_36-ko-aankada",
+   "movie": "36 Ko Aankada",
+   "slug": "36-ko-aankada",
+   "date": "2026-12-03",
+   "time": "03:50 PM",
+   "fmt": "2D",
+   "fails": 4,
+   "captures": [
+    {
+     "at": "2026-12-03T12:22:41",
+     "min": 207,
+     "sold": 0,
+     "available": 164,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 164,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T12:32:51",
+     "min": 197,
+     "sold": 0,
+     "available": 164,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 164,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T12:43:03",
+     "min": 186,
+     "sold": 0,
+     "available": 164,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 164,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T12:53:16",
+     "min": 176,
+     "sold": 0,
+     "available": 164,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 164,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:03:23",
+     "min": 166,
+     "sold": 0,
+     "available": 164,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 164,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:13:32",
+     "min": 156,
+     "sold": 0,
+     "available": 164,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 164,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:23:49",
+     "min": 146,
+     "sold": 0,
+     "available": 164,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 164,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:34:11",
+     "min": 135,
+     "sold": 0,
+     "available": 164,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 164,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:44:20",
+     "min": 125,
+     "sold": 0,
+     "available": 164,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 164,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:54:27",
+     "min": 115,
+     "sold": 0,
+     "available": 164,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 164,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    }
+   ],
+   "show_id": 65,
+   "hall": "West Hall",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://midtown.com.np/showdetail/65",
+   "fail_at": "2026-12-03T14:06:54"
+  },
+  {
+   "key": "2026-12-03_1800_batulo-jun",
+   "movie": "Batulo Jun",
+   "slug": "batulo-jun",
+   "date": "2026-12-03",
+   "time": "06:00 PM",
+   "fmt": "2D",
+   "fails": 4,
+   "captures": [
+    {
+     "at": "2026-12-03T12:22:43",
+     "min": 337,
+     "sold": 0,
+     "available": 166,
+     "reserved": 12,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 0,
+       "available": 166,
+       "reserved": 12,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T12:32:54",
+     "min": 327,
+     "sold": 0,
+     "available": 170,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 0,
+       "available": 170,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T12:43:06",
+     "min": 316,
+     "sold": 0,
+     "available": 170,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 0,
+       "available": 170,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T12:53:19",
+     "min": 306,
+     "sold": 0,
+     "available": 170,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 0,
+       "available": 170,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:03:42",
+     "min": 296,
+     "sold": 0,
+     "available": 170,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 0,
+       "available": 170,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:13:52",
+     "min": 286,
+     "sold": 0,
+     "available": 170,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 0,
+       "available": 170,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:24:25",
+     "min": 275,
+     "sold": 0,
+     "available": 170,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 0,
+       "available": 170,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:34:31",
+     "min": 265,
+     "sold": 0,
+     "available": 170,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 0,
+       "available": 170,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:44:39",
+     "min": 255,
+     "sold": 0,
+     "available": 170,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 0,
+       "available": 170,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:54:47",
+     "min": 245,
+     "sold": 2,
+     "available": 166,
+     "reserved": 10,
+     "total": 178,
+     "revenue": 800.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 2,
+       "available": 166,
+       "reserved": 10,
+       "total": 178,
+       "revenue": 800.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    }
+   ],
+   "show_id": 64,
+   "hall": "East Hall",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://midtown.com.np/showdetail/64",
+   "fail_at": "2026-12-03T14:07:26"
+  },
+  {
+   "key": "2026-12-03_1830_ramayana-rise-of-legend",
+   "movie": "Ramayana: Rise of Legend",
+   "slug": "ramayana-rise-of-legend",
+   "date": "2026-12-03",
+   "time": "06:30 PM",
+   "fmt": "2D",
+   "fails": 4,
+   "captures": [
+    {
+     "at": "2026-12-03T12:22:46",
+     "min": 367,
+     "sold": 3,
+     "available": 160,
+     "reserved": 9,
+     "total": 172,
+     "revenue": 1200.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 3,
+       "available": 160,
+       "reserved": 9,
+       "total": 172,
+       "revenue": 1200.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T12:33:13",
+     "min": 356,
+     "sold": 3,
+     "available": 159,
+     "reserved": 10,
+     "total": 172,
+     "revenue": 1200.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 3,
+       "available": 159,
+       "reserved": 10,
+       "total": 172,
+       "revenue": 1200.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T12:43:24",
+     "min": 346,
+     "sold": 3,
+     "available": 160,
+     "reserved": 9,
+     "total": 172,
+     "revenue": 1200.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 3,
+       "available": 160,
+       "reserved": 9,
+       "total": 172,
+       "revenue": 1200.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T12:53:38",
+     "min": 336,
+     "sold": 3,
+     "available": 157,
+     "reserved": 12,
+     "total": 172,
+     "revenue": 1200.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 3,
+       "available": 157,
+       "reserved": 12,
+       "total": 172,
+       "revenue": 1200.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:03:45",
+     "min": 326,
+     "sold": 3,
+     "available": 161,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 1200.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 3,
+       "available": 161,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 1200.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:13:54",
+     "min": 316,
+     "sold": 4,
+     "available": 159,
+     "reserved": 9,
+     "total": 172,
+     "revenue": 1600.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 4,
+       "available": 159,
+       "reserved": 9,
+       "total": 172,
+       "revenue": 1600.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:24:27",
+     "min": 305,
+     "sold": 4,
+     "available": 160,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 1600.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 4,
+       "available": 160,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 1600.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:34:33",
+     "min": 295,
+     "sold": 4,
+     "available": 159,
+     "reserved": 9,
+     "total": 172,
+     "revenue": 1600.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 4,
+       "available": 159,
+       "reserved": 9,
+       "total": 172,
+       "revenue": 1600.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:44:42",
+     "min": 285,
+     "sold": 3,
+     "available": 161,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 1200.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 3,
+       "available": 161,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 1200.0
+      }
+     ],
+     "quality": {
+      "status": "warning",
+      "warnings": [
+       "sold_count_decreased"
+      ],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:54:50",
+     "min": 275,
+     "sold": 3,
+     "available": 161,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 1200.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 400.0,
+       "sold": 3,
+       "available": 161,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 1200.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    }
+   ],
+   "show_id": 66,
+   "hall": "West Hall",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://midtown.com.np/showdetail/66",
+   "fail_at": "2026-12-03T14:07:26"
+  }
+ ]
+}

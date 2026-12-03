@@ -1,0 +1,725 @@
+{
+ "date": "2026-12-04",
+ "shows": [
+  {
+   "key": "2026-12-04_0800_maatrubhumi-may-war-rest-in-peace",
+   "movie": "Maatrubhumi: May War Rest in Peace",
+   "slug": "maatrubhumi-may-war-rest-in-peace",
+   "date": "2026-12-04",
+   "time": "08:00 AM",
+   "fmt": "2D",
+   "fails": 4,
+   "captures": [
+    {
+     "at": "2026-12-03T12:46:30",
+     "min": 1153,
+     "sold": 0,
+     "available": 170,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 250.0,
+       "sold": 0,
+       "available": 170,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:16:44",
+     "min": 1123,
+     "sold": 2,
+     "available": 166,
+     "reserved": 10,
+     "total": 178,
+     "revenue": 500.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 250.0,
+       "sold": 2,
+       "available": 166,
+       "reserved": 10,
+       "total": 178,
+       "revenue": 500.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:46:50",
+     "min": 1093,
+     "sold": 2,
+     "available": 168,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 500.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 250.0,
+       "sold": 2,
+       "available": 168,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 500.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    }
+   ],
+   "show_id": 79,
+   "hall": "East Hall",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://midtown.com.np/showdetail/79",
+   "fail_at": "2026-12-03T14:19:29"
+  },
+  {
+   "key": "2026-12-04_0825_eetha",
+   "movie": "Eetha",
+   "slug": "eetha",
+   "date": "2026-12-04",
+   "time": "08:25 AM",
+   "fmt": "2D",
+   "fails": 4,
+   "captures": [
+    {
+     "at": "2026-12-03T12:51:59",
+     "min": 1173,
+     "sold": 0,
+     "available": 164,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 250.0,
+       "sold": 0,
+       "available": 164,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:22:14",
+     "min": 1142,
+     "sold": 0,
+     "available": 164,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 250.0,
+       "sold": 0,
+       "available": 164,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:52:24",
+     "min": 1112,
+     "sold": 0,
+     "available": 164,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 250.0,
+       "sold": 0,
+       "available": 164,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    }
+   ],
+   "show_id": 84,
+   "hall": "West Hall",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://midtown.com.np/showdetail/84",
+   "fail_at": "2026-12-03T14:25:02"
+  },
+  {
+   "key": "2026-12-04_1105_batulo-jun",
+   "movie": "Batulo Jun",
+   "slug": "batulo-jun",
+   "date": "2026-12-04",
+   "time": "11:05 AM",
+   "fmt": "2D",
+   "fails": 4,
+   "captures": [
+    {
+     "at": "2026-12-03T12:46:33",
+     "min": 1338,
+     "sold": 0,
+     "available": 178,
+     "reserved": 0,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 178,
+       "reserved": 0,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:16:46",
+     "min": 1308,
+     "sold": 0,
+     "available": 170,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 170,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:46:53",
+     "min": 1278,
+     "sold": 0,
+     "available": 170,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 170,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    }
+   ],
+   "show_id": 80,
+   "hall": "East Hall",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://midtown.com.np/showdetail/80",
+   "fail_at": "2026-12-03T14:19:29"
+  },
+  {
+   "key": "2026-12-04_1405_maatrubhumi-may-war-rest-in-peace",
+   "movie": "Maatrubhumi: May War Rest in Peace",
+   "slug": "maatrubhumi-may-war-rest-in-peace",
+   "date": "2026-12-04",
+   "time": "02:05 PM",
+   "fmt": "2D",
+   "fails": 4,
+   "captures": [
+    {
+     "at": "2026-12-03T12:46:35",
+     "min": 1518,
+     "sold": 0,
+     "available": 178,
+     "reserved": 0,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 178,
+       "reserved": 0,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:16:48",
+     "min": 1488,
+     "sold": 0,
+     "available": 168,
+     "reserved": 10,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 168,
+       "reserved": 10,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:47:12",
+     "min": 1457,
+     "sold": 2,
+     "available": 168,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 880.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 2,
+       "available": 168,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 880.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    }
+   ],
+   "show_id": 81,
+   "hall": "East Hall",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://midtown.com.np/showdetail/81",
+   "fail_at": "2026-12-03T14:19:45"
+  },
+  {
+   "key": "2026-12-04_1430_eetha",
+   "movie": "Eetha",
+   "slug": "eetha",
+   "date": "2026-12-04",
+   "time": "02:30 PM",
+   "fmt": "2D",
+   "fails": 4,
+   "captures": [
+    {
+     "at": "2026-12-03T12:52:02",
+     "min": 1537,
+     "sold": 0,
+     "available": 164,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 164,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:22:17",
+     "min": 1507,
+     "sold": 0,
+     "available": 159,
+     "reserved": 13,
+     "total": 172,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 159,
+       "reserved": 13,
+       "total": 172,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:52:26",
+     "min": 1477,
+     "sold": 0,
+     "available": 164,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 164,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    }
+   ],
+   "show_id": 86,
+   "hall": "West Hall",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://midtown.com.np/showdetail/86",
+   "fail_at": "2026-12-03T14:25:02"
+  },
+  {
+   "key": "2026-12-04_1710_batulo-jun",
+   "movie": "Batulo Jun",
+   "slug": "batulo-jun",
+   "date": "2026-12-04",
+   "time": "05:10 PM",
+   "fmt": "2D",
+   "fails": 4,
+   "captures": [
+    {
+     "at": "2026-12-03T12:46:38",
+     "min": 1703,
+     "sold": 0,
+     "available": 178,
+     "reserved": 0,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 178,
+       "reserved": 0,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:16:51",
+     "min": 1673,
+     "sold": 0,
+     "available": 170,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 170,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:47:15",
+     "min": 1642,
+     "sold": 0,
+     "available": 170,
+     "reserved": 8,
+     "total": 178,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 170,
+       "reserved": 8,
+       "total": 178,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    }
+   ],
+   "show_id": 82,
+   "hall": "East Hall",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://midtown.com.np/showdetail/82",
+   "fail_at": "2026-12-03T14:19:45"
+  },
+  {
+   "key": "2026-12-04_1750_36-ko-aankada",
+   "movie": "36 Ko Aankada",
+   "slug": "36-ko-aankada",
+   "date": "2026-12-04",
+   "time": "05:50 PM",
+   "fmt": "2D",
+   "fails": 4,
+   "captures": [
+    {
+     "at": "2026-12-03T12:52:04",
+     "min": 1737,
+     "sold": 0,
+     "available": 164,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 164,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:22:19",
+     "min": 1707,
+     "sold": 0,
+     "available": 164,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 164,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:52:28",
+     "min": 1677,
+     "sold": 0,
+     "available": 164,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 164,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    }
+   ],
+   "show_id": 87,
+   "hall": "West Hall",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://midtown.com.np/showdetail/87",
+   "fail_at": "2026-12-03T14:25:02"
+  },
+  {
+   "key": "2026-12-04_2030_maatrubhumi-may-war-rest-in-peace",
+   "movie": "Maatrubhumi: May War Rest in Peace",
+   "slug": "maatrubhumi-may-war-rest-in-peace",
+   "date": "2026-12-04",
+   "time": "08:30 PM",
+   "fmt": "2D",
+   "fails": 4,
+   "captures": [
+    {
+     "at": "2026-12-03T12:52:07",
+     "min": 1897,
+     "sold": 0,
+     "available": 164,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 0.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 0,
+       "available": 164,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 0.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:22:22",
+     "min": 1867,
+     "sold": 2,
+     "available": 162,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 880.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 2,
+       "available": 162,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 880.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    },
+    {
+     "at": "2026-12-03T13:52:48",
+     "min": 1837,
+     "sold": 2,
+     "available": 162,
+     "reserved": 8,
+     "total": 172,
+     "revenue": 880.0,
+     "tiers": [
+      {
+       "name": "Gold",
+       "price": 440.0,
+       "sold": 2,
+       "available": 162,
+       "reserved": 8,
+       "total": 172,
+       "revenue": 880.0
+      }
+     ],
+     "quality": {
+      "status": "unverified",
+      "warnings": [],
+      "tier_count": 1
+     }
+    }
+   ],
+   "show_id": 88,
+   "hall": "West Hall",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://midtown.com.np/showdetail/88",
+   "fail_at": "2026-12-03T14:25:18"
+  }
+ ]
+}

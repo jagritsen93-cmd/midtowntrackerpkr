@@ -1,0 +1,31 @@
+{
+ "updated": "2026-12-03T16:06:24",
+ "today": "2026-12-03",
+ "cinema": "MidTown Cinemas, Pokhara",
+ "dates": [
+  "2026-12-03",
+  "2026-12-04"
+ ],
+ "movies": {
+  "batulo-jun": {
+   "title": "Batulo Jun",
+   "poster": "posters/batulo-jun.webp"
+  },
+  "ramayana-rise-of-legend": {
+   "title": "Ramayana: Rise of Legend",
+   "poster": "posters/ramayana-rise-of-legend.webp"
+  },
+  "36-ko-aankada": {
+   "title": "36 Ko Aankada",
+   "poster": "posters/36-ko-aankada.webp"
+  },
+  "maatrubhumi-may-war-rest-in-peace": {
+   "title": "Maatrubhumi: May War Rest in Peace",
+   "poster": "posters/maatrubhumi-may-war-rest-in-peace.webp"
+  },
+  "eetha": {
+   "title": "Eetha",
+   "poster": "posters/eetha.webp"
+  }
+ }
+}

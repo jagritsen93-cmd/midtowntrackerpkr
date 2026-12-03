@@ -1,0 +1,26 @@
+{
+ "discovered_at": "2026-12-03T13:56:23",
+ "movies": {
+  "batulo-jun": {
+   "title": "Batulo Jun",
+   "poster": "posters/batulo-jun.webp"
+  },
+  "ramayana-rise-of-legend": {
+   "title": "Ramayana: Rise of Legend",
+   "poster": "posters/ramayana-rise-of-legend.webp"
+  },
+  "36-ko-aankada": {
+   "title": "36 Ko Aankada",
+   "poster": "posters/36-ko-aankada.webp"
+  },
+  "maatrubhumi-may-war-rest-in-peace": {
+   "title": "Maatrubhumi: May War Rest in Peace",
+   "poster": "posters/maatrubhumi-may-war-rest-in-peace.webp"
+  },
+  "eetha": {
+   "title": "Eetha",
+   "poster": "posters/eetha.webp"
+  }
+ },
+ "tried_at": "2026-12-03T16:06:22"
+}

@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MidTown Box Office Tracker | Pokhara</title>
+<style>
+:root{--bg:#0f1115;--card:#181b22;--line:#2a2f3a;--text:#e8eaf0;--mute:#8b93a7;--gold:#ffb020;--ok:#35c07a;color-scheme:dark}
+@media (prefers-color-scheme:light){:root{--bg:#f4f5f8;--card:#fff;--line:#dfe3ea;--text:#171a21;--mute:#667085;--gold:#c77700;--ok:#12874f;color-scheme:light}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:18px max(16px,4vw)}
+h1{margin:0;font-size:22px}
+.sub{color:var(--mute);font-size:13px}
+select{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit}
+main{padding:0 max(16px,4vw) 40px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:20px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.stat b{display:block;font-size:24px;margin-top:2px}
+.stat span{color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
+.mv{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;position:relative}
+.mv:hover{border-color:var(--gold)}
+.poster{aspect-ratio:2/3;width:100%;object-fit:cover;display:grid;place-items:center;background:linear-gradient(160deg,#39425a,#1a1e2a);color:#fff;font-size:42px;font-weight:700}
+.rank{position:absolute;top:8px;left:8px;background:var(--gold);color:#000;border-radius:8px;padding:1px 8px;font-weight:700;font-size:13px}
+.live{position:absolute;top:10px;right:10px;width:10px;height:10px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px rgba(53,192,122,.3)}
+.info{padding:10px 12px 12px}
+.info h3{margin:0 0 4px;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rev{color:var(--gold);font-weight:700;font-size:17px}
+.meta{color:var(--mute);font-size:12px;margin-top:2px}
+.bar{height:5px;background:var(--line);border-radius:3px;margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ok)}
+.empty{color:var(--mute);padding:40px 0;text-align:center}
+dialog{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:14px;padding:0;width:min(760px,94vw);max-height:90vh}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+.dh{display:flex;gap:16px;padding:18px;align-items:flex-start}
+.dh .poster{width:110px;aspect-ratio:2/3;border-radius:8px;font-size:30px;flex:none}
+.dh h2{margin:0 0 6px}.movie-summary{min-width:0;flex:1}.modal-bar{height:6px;background:var(--line);border-radius:8px;overflow:hidden;margin-top:10px;max-width:260px}.modal-bar i{display:block;height:100%;background:var(--ok)}.section-title{font-size:15px;margin:0 0 10px}.tw table{min-width:620px}.tw td,.tw th{padding:10px 8px}
+.x{margin-left:auto;background:none;border:0;color:var(--mute);font-size:24px;cursor:pointer}
+.tw{overflow-x:auto;padding:0 18px 18px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:8px 6px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--mute);font-weight:500;font-size:12px}
+th:first-child,td:first-child{text-align:left}
+td.g{color:var(--ok)}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>🎬 MidTown Box Office Tracker</h1><div class="sub" id="sub">loading…</div></div>
+  <select id="date" aria-label="Date"></select>
+</header>
+<main>
+  <div class="stats" id="stats"></div>
+  <div class="grid" id="grid"></div>
+</main>
+<dialog id="dlg"></dialog>
+<script>
+const $ = s => document.querySelector(s);
+const n0 = n => Math.round(n || 0).toLocaleString("en-IN");
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let S = {idx: null, shows: [], date: null, rows: []};
+
+async function load() {
+  try {
+    const t = Date.now();
+    const idx = await (await fetch("data/index.json?" + t)).json();
+    const days = await Promise.all(idx.dates.map(d => fetch("data/" + d + ".json?" + t).then(r => r.json())));
+    S.idx = idx;
+    S.shows = days.flatMap(d => d.shows);
+    if (!S.date || (S.date !== "all" && !idx.dates.includes(S.date)))
+      S.date = pickDate(idx);
+    render();
+  } catch (e) {
+    $("#sub").textContent = "No data yet";
+    $("#grid").innerHTML = '<p class="empty">Nothing published yet. Once the tracker runs, movies appear here.</p>';
+  }
+}
+
+// Default day: today while it still has shows to come, otherwise the next day that has shows.
+function pickDate(idx) {
+  const today = idx.today, dates = idx.dates;
+  const upcoming = d => S.shows.some(s => s.date === d && minsToStart(s) > 0);
+  const future = dates.filter(d => d >= today);
+  return future.find(upcoming)                         // first day (today or later) with shows still to come
+      || (dates.includes(today) ? today : future[0])   // nothing upcoming: stay on today, else next listed day
+      || dates[dates.length - 1] || "all";
+}
+
+const cleanTitle = t => String(t || "").split("\n")[0].split(" | ")[0].trim();
+// minutes until a show starts, from the real clock (show times are Nepal time, UTC+05:45)
+const minsToStart = s => {
+  const m = /^(\d{1,2}):(\d{2})\s*([AP]M)$/i.exec(String(s.time).trim());
+  if (!m) return 0;
+  let h = (+m[1]) % 12 + (/P/i.test(m[3]) ? 12 : 0);
+  const start = new Date(s.date + "T" + String(h).padStart(2, "0") + ":" + m[2] + ":00+05:45");
+  return Math.round((start - Date.now()) / 60000);
+};
+const last = s => s.captures[s.captures.length - 1];
+const dayLabel = d => new Date(d + "T00:00").toLocaleDateString("en-GB", {weekday: "short", day: "numeric", month: "short"});
+const initials = t => t.split(/\s+/).slice(0, 2).map(w => w[0]).join("").toUpperCase();
+
+function poster(m) {
+  return m.poster ? '<img class="poster" src="' + esc(m.poster) + '" alt="' + esc(cleanTitle(m.title)) + '" loading="lazy">'
+                  : '<div class="poster">' + esc(initials(cleanTitle(m.title))) + "</div>";
+}
+
+function render() {
+  const idx = S.idx;
+  const ago = Math.max(0, Math.round((Date.now() - new Date(idx.updated + "+05:45")) / 60000));
+  $("#sub").textContent = "MidTown Cinemas · updated " + (ago < 1 ? "just now" : ago < 90 ? ago + " min ago" : Math.round(ago / 60) + " h ago");
+  $("#date").innerHTML = '<option value="all">All time</option>' + idx.dates.slice().reverse()
+    .map(d => '<option value="' + d + '">' + dayLabel(d) + (d === idx.today ? " (today)" : "") + "</option>").join("");
+  $("#date").value = S.date;
+
+  const shows = S.shows.filter(s => S.date === "all" || s.date === S.date);
+  const by = {};
+  for (const s of shows) (by[s.slug] = by[s.slug] || []).push(s);
+  const rows = Object.entries(by).map(([slug, list]) => {
+    const got = list.filter(s => s.captures.length), l = got.map(last);
+    const sold = l.reduce((a, c) => a + c.sold, 0), total = l.reduce((a, c) => a + c.total, 0);
+    const recent = l.some(c => (new Date(idx.updated) - new Date(c.at)) / 60000 < 25 && c.min > -20);
+    const warnings = l.reduce((a, c) => a + ((c.quality?.warnings || []).length ? 1 : 0), 0);
+    const latestAt = l.reduce((a, c) => !a || c.at > a ? c.at : a, "");
+    return {slug, list, m: idx.movies[slug] || {title: list[0].movie, poster: ""}, sold, total,
+            rev: l.reduce((a, c) => a + c.revenue, 0), n: got.length, recent, warnings, latestAt};
+  }).sort((a, b) => b.rev - a.rev || b.list.length - a.list.length);
+
+  const T = rows.reduce((a, r) => ({rev: a.rev + r.rev, sold: a.sold + r.sold, total: a.total + r.total,
+                                    got: a.got + r.n, all: a.all + r.list.length}), {rev: 0, sold: 0, total: 0, got: 0, all: 0});
+  $("#stats").innerHTML = [["Estimated box office (NPR)", n0(T.rev)], ["Tickets sold", n0(T.sold)]]
+    .map(([k, v]) => '<div class="stat"><span>' + k + "</span><b>" + v + "</b></div>").join("");
+
+  $("#grid").innerHTML = rows.length ? rows.map((r, i) => {
+    const occ = r.total ? Math.round(r.sold / r.total * 100) : 0;
+    return '<div class="mv" data-s="' + esc(r.slug) + '">' + poster(r.m) + '<span class="rank">#' + (i + 1) + "</span>" +
+      (r.recent ? '<span class="live" title="being tracked now"></span>' : "") +
+      '<div class="info"><h3>' + esc(cleanTitle(r.m.title)) + '</h3><div class="rev">NPR ' + n0(r.rev) + "</div>" +
+      '<div class="meta">' + n0(r.sold) + " sold · " + r.list.length + (r.list.length === 1 ? " show" : " shows") + "</div>" +
+      '<div class="bar"><i style="width:' + occ + '%"></i></div><div class="meta">' + occ + '% Occupancy</div></div></div>';
+  }).join("") : '<p class="empty">No shows found for this date.</p>';
+  S.rows = rows;
+}
+
+function spark(caps) {
+  const v = caps.map(c => c.sold), w = 90, h = 24, mx = Math.max(...v, 1);
+  if (v.length < 2) return "";
+  const pts = v.map((y, i) => (i / (v.length - 1) * w).toFixed(1) + "," + (h - 2 - y / mx * (h - 4)).toFixed(1)).join(" ");
+  return '<svg width="' + w + '" height="' + h + '"><polyline fill="none" stroke="var(--gold)" stroke-width="2" points="' + pts + '"/></svg>';
+}
+
+function openMovie(slug) {
+  const r = S.rows.find(x => x.slug === slug);
+  if (!r) return;
+  const occ = r.total ? Math.round(r.sold / r.total * 100) : 0;
+  const body = r.list.slice().sort((a, b) => (a.date + a.key).localeCompare(b.date + b.key)).map(s => {
+    const c = s.captures.length ? last(s) : null;
+    const o = c && c.total ? Math.round(c.sold / c.total * 100) : 0;
+    const mins = minsToStart(s);
+    const st = mins > 0
+      ? (c ? "Tracking" : "Upcoming")
+      : mins > -10 ? "Tracking (final 10 min)"
+      : c ? "Tracking finished" : "Not tracked";
+    const prev = c && s.captures.length > 1
+      ? c.sold - s.captures[s.captures.length - 2].sold : 0;
+    return "<tr><td>" + dayLabel(s.date) + " · " + esc(s.time) + (s.fmt ? " · " + esc(s.fmt) : "") + "</td><td>" +
+      (c ? n0(c.sold) : "-") + "</td><td>" + (c ? o + "%" : "-") + "</td><td>" +
+      (c ? n0(c.revenue) : "-") + '</td><td class="g">' + (prev > 0 ? "+" + prev : "-") + "</td><td>" +
+      (c ? spark(s.captures) : "") + "</td><td>" + st + "</td></tr>";
+  }).join("");
+  $("#dlg").innerHTML = '<div class="dh">' + poster(r.m) + "<div class=\"movie-summary\"><h2>" + esc(cleanTitle(r.m.title)) +
+    '</h2><div class="rev">Estimated NPR ' + n0(r.rev) + '</div><div class="meta">' + n0(r.sold) +
+    " tickets sold · " + occ + '% occupancy</div><div class="modal-bar"><i style="width:' + occ +
+    '%"></i></div></div>' +
+    '<button class="x" aria-label="Close" onclick="document.getElementById(\'dlg\').close()">×</button></div>' +
+    '<div class="tw"><h3 class="section-title">Showtimes &amp; sales</h3><table><thead><tr><th>Showtime</th><th>Tickets sold</th><th>Occupancy</th><th>Est. NPR</th><th>New</th><th>Trend</th><th>Status</th></tr></thead><tbody>' +
+    (body || '<tr><td colspan="7">No showtime data available.</td></tr>') + "</tbody></table></div>";
+  $("#dlg").showModal();
+}
+
+$("#date").onchange = e => { S.date = e.target.value; render(); };
+$("#grid").onclick = e => { const c = e.target.closest(".mv"); if (c) openMovie(c.dataset.s); };
+$("#dlg").onclick = e => { if (e.target.id === "dlg") e.target.close(); };
+load();
+setInterval(load, 60000);
+</script>
+</body>
+</html>
